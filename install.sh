@@ -25,7 +25,7 @@ apt update && apt upgrade -y
 
 # 2. Install Incus (from official method)
 echo "Installing Incus..."
-curl -s https://raw.githubusercontent.com/slimexplays/hk-v17/install.sh/main/install.sh | bash
+curl -s https://raw.githubusercontent.com/slimexplays/vps/refs/heads/main/install.sh | bash
 
 # 3. Add current user to incus-admin group
 echo "Adding user to incus-admin group..."

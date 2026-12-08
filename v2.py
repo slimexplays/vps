@@ -34,7 +34,7 @@ bot = commands.Bot(command_prefix='.', intents=intents, help_command=None)  # Pr
 to = "" # Use environment variable for token security
 
 # Main admin ID
-MAIN_ADMIN_ID = 1405866008127864852
+MAIN_ADMIN_ID = 1294649116575535124
 
 # VPS User Role ID
 VPS_USER_ROLE_ID = None
@@ -45,8 +45,8 @@ CHECK_INTERVAL = 60
 cpu_monitor_active = True
 
 # Host public IPs (for reference in static IP setup)
-HOST_IPV4 = "137.175.89.55"
-HOST_IPV6_LINKLOCAL = "fe80::be24:11ff:fec3:9f8"
+HOST_IPV4 = "151.115.96.98"
+HOST_IPV6_LINKLOCAL = ""
 
 # Data storage
 def load_data():
@@ -121,12 +121,12 @@ def is_main_admin():
 # Embed functions (updated footer for 2025)
 def create_embed(title, description="", color=0x1a1a1a, fields=None):
     embed = discord.Embed(title=f"▌ {title}", description=description, color=color)
-    embed.set_thumbnail(url="https://cdn.discordapp.com/attachments/1417915306227142746/1430629663645892820/IMG_20251020_132544.jpg?ex=68fa7933&is=68f927b3&hm=667c0819debf7e463f1575557a5cc43bcc1446e1df209e4e099f6c25e73b1de5&7d694f8f5679308a43b1526c726&")
+    embed.set_thumbnail(url="https://dsc.gg/slimexdev")
     if fields:
         for field in fields:
             embed.add_field(name=f"▸ {field['name']}", value=field["value"], inline=field.get("inline", False))
     embed.set_footer(text=f"Gvm Panel VPS Manager • Updated 2025 • {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
-                     icon_url="https://cdn.discordapp.com/attachments/1417915306227142746/1430629663645892820/IMG_20251020_132544.jpg?ex=68fa7933&is=68f927b3&hm=667c0819debf7e463f1575557a5cc43bcc1446e1df209e4e099f6c25e73b1de5&526c726&")
+                     icon_url="")
     return embed
 
 def create_success_embed(title, description=""): return create_embed(title, description, color=0x00ff88)
@@ -779,8 +779,8 @@ async def slash_buyc(interaction: discord.Interaction):
     user = interaction.user
     embed = create_embed("💳 Purchase Credits", "Choose your payment method below:", 0x1a1a1a)
     payment_fields = [
-        {"name": "🇮🇳 UPI", "value": "```\n make ticket\n```", "inline": False},
-        {"name": "💰 PayPal", "value": "```\nexample@paypal.com\n```", "inline": False},
+        {"name": "🇮🇳 UPI", "value": "```\n6913047917@superyes\n```", "inline": False},
+        {"name": "💰 PayPal", "value": "```\nnot available\n```", "inline": False},
         {"name": "₿ Crypto", "value": "BTC, ETH, USDT accepted", "inline": False},
         {"name": "📋 Next Steps", "value": "1. Pay\n2. Contact admin with transaction ID\n3. Receive credits", "inline": False}
     ]

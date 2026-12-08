@@ -9,8 +9,8 @@
 
 set -e  # Exit on error
 
-HOST_IPV4="137.175.89.55"
-HOST_IPV6_LINKLOCAL="fe80::be24:11ff:fec3:9f8"
+HOST_IPV4="151.115.96.98"
+HOST_IPV6_LINKLOCAL=""
 HOST_IFACE="eth0"  # Change to your host network interface
 STORAGE_POOL="btrpool"
 BRIDGE_NAME="incusbr0"
@@ -25,7 +25,7 @@ apt update && apt upgrade -y
 
 # 2. Install Incus (from official method)
 echo "Installing Incus..."
-curl -s https://raw.githubusercontent.com/Ankitboss790/hk-v17/install.sh/main/install.sh | bash
+curl -s https://raw.githubusercontent.com/slimexplays/hk-v17/install.sh/main/install.sh | bash
 
 # 3. Add current user to incus-admin group
 echo "Adding user to incus-admin group..."
